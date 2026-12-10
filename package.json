@@ -25,9 +25,9 @@
     "check": "npm run lint && npm run typecheck && npm test && npm run build"
   },
   "dependencies": {
-    "@google/genai": "3.6.1",
+    "@google/genai": "3.7.0",
     "@hono/node-server": "2.1.11",
-    "hono": "4.13.22",
+    "hono": "4.13.23",
     "zod": "4.6.7"
   },
   "devDependencies": {
